@@ -1,5 +1,3 @@
-Welcome to the too-many-cooks wiki!
-
 1. Inspirations
 2. Gameplay
 3. Random Ideas
